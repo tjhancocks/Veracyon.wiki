@@ -1,0 +1,1 @@
+The following BASH script can be run on macOS to install the necessary compiler toolchain that Veracyon requires: https://gist.github.com/tjhancocks/c4a4bd5357e23520403d50b3a925c39c
