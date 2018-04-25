@@ -1,0 +1,1 @@
+Veracyon uses a custom bootloader to manage its boot process. This bootloader is called _CoreLoader_.
