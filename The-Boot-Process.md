@@ -33,7 +33,7 @@ The boot sector is the first physical and logical sector on the volume (disk or 
 
 The boot sector has just 512 bytes to play with and due to this constraint the boot sector is given just one job within _CoreLoader_, to load the **Stage 1.5** and **Stage 2** into memory and then call **Stage 1.5**.
 
-Information should be encoded into the bootsector describing the physical medium from which _CoreLoader_ is being executed from, that it can then use to identify the where the remainder of _CoreLoader__ is located.
+Information should be encoded into the bootsector describing the physical medium from which _CoreLoader_ is being executed from, that it can then use to identify the where the remainder of _CoreLoader_ is located.
 
 The boot sector is expected/required to load the remainder of _CoreLoader at `0000:8000`, and then perform a far jump to that address.
 
