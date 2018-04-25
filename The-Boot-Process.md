@@ -35,7 +35,7 @@ The boot sector has just 512 bytes to play with and due to this constraint the b
 
 Information should be encoded into the bootsector describing the physical medium from which _CoreLoader_ is being executed from, that it can then use to identify the where the remainder of _CoreLoader_ is located.
 
-The boot sector is expected/required to load the remainder of _CoreLoader at `0000:8000`, and then perform a far jump to that address.
+The boot sector is expected/required to load the remainder of _CoreLoader_ at `0000:8000`, and then perform a far jump to that address.
 
 The boot sector is specific to the file system it is located in.
 
